@@ -1,7 +1,7 @@
-# Proyectos de videojuegos y VR
+# Videojuegos y realidad virtual
 
-Proyectos de desarrollo de videojuegos y realidad virtual en Unity / C#.
+Experiencias interactivas en Unity y C#.
 
-| Proyecto | Descripción | Enlace |
-|---|---|---|
-| **Solsticio VR** | Relajación e historia en realidad virtual para celular con visor Cardboard. | [Ver repositorio](https://github.com/ortizsirandacristopher-source/solsticio-vr) |
+| Proyecto | De qué trata |
+|---|---|
+| 🌅 [**Solsticio VR**](https://github.com/ortizsirandacristopher-source/solsticio-vr) | Relajación e historia en realidad virtual, para celular con visor Cardboard. Se controla con las manos |
