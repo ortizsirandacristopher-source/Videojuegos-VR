@@ -20,7 +20,7 @@ Laboratorio de realidad virtual para bachillerato, con calificación automática
 
 ### 🖐️ [NexoXR](https://github.com/ortizsirandacristopher-source/NexoXR-Presentacion)
 
-<a href="https://github.com/ortizsirandacristopher-source/NexoXR-Presentacion"><img src="https://github.com/ortizsirandacristopher-source/NexoXR-Presentacion/raw/main/imagenes/mano-y-ventana.jpg" width="640" alt="Mano virtual frente a una ventana flotante"></a>
+<a href="https://github.com/ortizsirandacristopher-source/NexoXR-Presentacion"><img src="https://github.com/ortizsirandacristopher-source/NexoXR-Presentacion/raw/main/imagenes/portada.jpg" width="640" alt="Puntos de seguimiento y mano virtual de NexoXR"></a>
 
 Mi SDK de Unity para usar las manos en realidad virtual. NexusLab lo utiliza.
 
